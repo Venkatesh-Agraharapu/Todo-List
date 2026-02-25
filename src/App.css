@@ -1,0 +1,388 @@
+/* *, ::before, ::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --size-xs: 0.5rem;
+  --size-s: 1rem;
+  --size-m: 1.5rem;
+  --size-lg: 2rem;
+}
+
+body {
+  background-color: #f5f5f5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  margin: 2rem auto;
+  background-color: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(to right, aqua, blue, violet);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background-color: #f8f8f8;
+}
+
+.input-group input::placeholder {
+  color: #999;
+}
+
+#save {
+  padding: 0.8rem 1.5rem;
+  background: linear-gradient(to right, aqua, blue, violet);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.todo-progress {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.progress-card {
+  flex: 1;
+  background: linear-gradient(145deg, #f8f9fa, #e9ecef);
+  padding: 1.2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.progress-card h3 {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.progress-card p {
+  font-size: 2rem;
+  font-weight: 600;
+  background: linear-gradient(to right, aqua, blue, violet);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.display-todos {
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.todo-item:last-child {
+  border-bottom: none;
+}
+
+.todo-checkbox {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.todo-text {
+  flex: 1;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.todo-actions button {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.edit-btn {
+  background: linear-gradient(to right, aqua, blue, violet);
+  color: white;
+}
+
+.delete-btn {
+  background-color: #ff4757;
+  color: white;
+}
+
+.todo-actions button:hover {
+  opacity: 0.8;
+} */
+
+
+
+
+
+
+ *, ::before, ::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --size-xs: 0.5rem;
+  --size-s: 1rem;
+  --size-m: 1.5rem;
+  --size-lg: 2rem;
+}
+
+body {
+  background-color: #f5f5f5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.container{
+  width:100%;
+  max-width:500px;
+  padding:var(--size-m) ;
+  margin:var(--size-s);
+  margin:5rem auto;
+  border:1px solid rgb(193, 199, 204);
+}
+
+header{
+  display: flex;
+  flex-direction: column;
+  gap:var(--size-s);
+  margin:1rem ;
+  padding: var(--size-s);
+  width:100%;
+}
+h1{
+  background:linear-gradient(to right, aqua 0%, blue 50%, violet 90%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  width:100%;
+  text-align:center
+}
+
+main{
+  display: flex;
+  flex-direction: column;
+  gap:var(--size-m);
+}
+
+.input-group{
+  display:flex;
+  gap:var(--size-s);
+
+}
+input{
+  width:100%;
+  padding:var(--size-xs) var(--size-m);
+  font-size: var(--size-s);
+  border:1px solid rgb(193, 199, 204);
+  border-radius: 4px;
+
+}
+.input-group button{
+padding:var(--size-xs) var(--size-m);
+background: linear-gradient(to right, aqua 0%, blue 50%);
+border:1px solid rgb(193, 199, 204);
+color:white;
+border-radius: 4px;;
+cursor:pointer;
+
+}
+
+.select{
+  padding:var(--size-xs) var(--size-s);
+  border: 1px solid rgb(193,199,204);
+}
+#opn1{
+  color:rgb(37, 224, 37);
+
+}
+
+#opn2{
+  color:rgb(224, 234, 20);
+}
+#opn3{
+  color:red
+}
+.todo-progress{
+ display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+.progress1{
+  flex: 2 1 100px;  /* Grow, shrink, base 100px */
+  min-width: 110px;   /* Minimum width */
+  background: linear-gradient(145deg, #f8f9fa, #e9ecef);
+  border-radius: 12px;
+  padding: 0.8rem 0.5rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border: 1px solid #e0e0e0;
+}
+.todo-progress .progress1{
+  padding: var(--size-xs) var(--size-m);
+  border: 1px solid rgb(193, 199, 204);
+  width:100%;
+  font-size: 0.8rem;;
+  background: linear-gradient(to right , aqua 0%, blue 50%, violet 90%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.display-todos{
+  margin-top: var(--size-s);
+  /* margin:var(--size-xs); */
+  list-style-type: none;
+  display: flex;;
+  flex-direction: column;
+  gap:var(--size-m)
+}
+.todo-item{
+  display:flex;
+  gap:var(--size-s)
+
+}
+.todo-item span{
+  border-bottom: 1px solid rgb(227, 230, 233);
+  padding:var(--size-xs) var(--size-s);
+  width: 100%;
+}
+
+.todo-text.completed
+{
+  border-left:4px solid rgb(37,224,37);
+  border-bottom:1px solid rgb(37, 224, 37)
+}
+.todo-text.pending
+{
+  border-left:4px solid rgb(235, 235, 51);
+  border-bottom:1px solid rgb(235, 235, 51)
+}
+.todo-text.notstarted
+{
+  border-left:4px solid red;
+  border-bottom:1px solid red
+}
+.buttons{
+   display: flex;
+  flex-direction: row;
+  gap:var(--size-xs)
+}
+.todo-item button{
+ 
+  width:90%;
+  padding:var(--size-xs) var(--size-s);
+  background:linear-gradient(to right, aqua 0%, blue 50%);
+  border:1px solid rgb(193, 199, 204);
+  color:white;
+  border-radius: 2px;;
+
+}
+#completed{
+   background: linear-gradient(rgb(61, 235, 61));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-left: 5px;
+  font-size:1.5rem
+}
+ #progress {
+  background: linear-gradient(rgb(224, 234, 20));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-left: 5px;
+    font-size:1.5rem
+
+}
+ #not-started {
+  background: linear-gradient(rgb(255, 21, 0));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-left: 5px;
+    font-size:1.5rem
+
+}
+
+#icon{
+  font-size: var(--size-s);
+}
+
+@media(min-width:325px){
+  header h1{
+      font-size:2rem;
+      text-align: center;
+      width: 100%;
+  }
+  
+ .todo-progress{
+  justify-content: center;
+  gap:0.9rem;
+    padding: var(--size-xs);
+width: 100%;
+ }
+
+ .progress1 h2{ 
+   font-size: 1rem;
+   
+}
+.todo-item span {
+  flex: 1;
+  color: #333;
+  font-size: 0.95rem;
+  word-break: break-word;        
+  white-space: normal;           
+  overflow-wrap: break-word;     
+  
+}
+.todo-item button{
+  padding:var(--size-xs);
+  font-size: 0.7rem;;
+}
+}
